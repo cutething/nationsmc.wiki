@@ -7,3 +7,7 @@ I'd start on a small explanation of the gamemode **here.** For all other guides,
 * Guide 2
 * Guide 3
 
+***
+**Third Party Info**
+
+* [TownyAdvanced - How Towny Works](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works)
