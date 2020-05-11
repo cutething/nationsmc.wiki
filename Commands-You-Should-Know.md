@@ -1,6 +1,6 @@
 # Pages for Featured Plugins:
 * [WildTP](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Wild)
-* [Chest Locking](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Locking-Your-Chests/Items)
+* [Chest Locking](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Locking-Your-Chests-and-Items)
 * [Marriage](https://www.spigotmc.org/resources/marriage-reloaded-1-15-1-8.18998/)
 * [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-15-ready-bees-bees-bee.62575/)
 
@@ -12,7 +12,7 @@
 > /rtp
 
 ***
-## Locking Your Chests/Items
+## Locking Your Chests and Items
     To lock a chest or door, simply take a sign and right click the chest/top of the door. If this doesn't work for any reason, or you'd like to add or remove players, use this command:
 > /lock [line number] [player]
 
