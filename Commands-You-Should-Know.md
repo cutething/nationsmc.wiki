@@ -1,6 +1,6 @@
 # Pages for Featured Plugins:
-* WildTP[WildTP](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Wild)
-* LockettePro
+* [WildTP](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Wild)
+* [Chest Locking](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Locking)
 * [Marriage](https://www.spigotmc.org/resources/marriage-reloaded-1-15-1-8.18998/)
 * [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-15-ready-bees-bees-bee.62575/)
 
