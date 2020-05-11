@@ -2,7 +2,7 @@
 * [WildTP](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Wild)
 * [Chest Locking](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Locking-Your-Chests-and-Items)
 * [Marriage](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#marriage)
-* [QuickShop](https://www.spigotmc.org/resources/quickshop-reremake-1-15-ready-bees-bees-bee.62575/)
+* [Player Made Shops](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know#Player-Made-Shops)
 
 ***
 
