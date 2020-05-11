@@ -1,4 +1,3 @@
-# New Town Defaults:
 All these defaults can be changed using Town permission commands. `Link Page Here` These are simply the defaults.
 **Explanations:**
 * **Build:** _If residents may build in the town without any extra ranks or special plot permissions._
