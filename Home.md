@@ -11,3 +11,4 @@ I'd start on a small explanation of the gamemode **here.** For all other guides,
 **Third Party Info**
 
 * [TownyAdvanced - How Towny Works](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works)
+* [TownyAdvanced - Commands List](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
