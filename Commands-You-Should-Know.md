@@ -30,3 +30,5 @@
     Heal your partner:
 > /marry heal
 
+    Toggle private chat:
+> /marry chat
