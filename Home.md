@@ -3,7 +3,7 @@ This Github page is where you'll find small guides on how to start playing Natio
 
 I'd start on a small explanation of the gamemode **here.** For all other guides, see below. :)
 
-* Guide 1
+* [New Town Defaults](https://github.com/cutething/nationsmc/wiki/Defaults-for-New-Towns)
 * Guide 2
 * Guide 3
 
