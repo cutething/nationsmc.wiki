@@ -1,3 +1,13 @@
+# Creating a Town and Nation
+
+To create a town, simply do `/t new [name]`. It will cost $250.
+
+To create a nation (needed to declare war), simply do `/n new [name]`. You must be a mayor to do this, and it will cost $1000. If you'd rather join a nation, the command is `/n join [name]` if the nation has invited you or if the nation is open.
+
+To invite others to your town do `/t invite [name]`.
+
+To invite other towns to your nation, do `/n invite [town name]`.
+
 # Player Town Permissions
 
 The defaults for citizens can be found by simply looking at `/t` in the `Perm:` section. To change these, you have a few commands to deviate from the defaults:
@@ -58,7 +68,7 @@ Certain plot types can only be set by mayors and assistants:
 **These types can be used by any resident that owns the plot:**
 * Shop: Designates the plot to a shop. Can be taxed by assistants or mayors by using `/town set shoptax {$$}`. You might want to limit residents from selling things unless they're doing it in a shop plot, so you may collect taxes. This is totally optional, though.
 * Inn: Allows anyone to use a bed to set their '/res spawn' and spawn on death. The Inn plot will still deny a player who is in a nation declared as an enemy by your nation.
-* Farm: A Farm plot players to only build/destroy farm blocks (LONG_GRASS, DOUBLE_PLANT, YELLOW_FLOWER, RED_ROSE, PUMPKIN_STEM, MELON_STEM, BEETROOT_BLOCK, CARROT, POTATO, CROPS, MELON_BLOCK, PUMPKIN). Farm plots also allow player to kill animals in the plot.
+* Farm: A Farm plot players to only build/destroy farm blocks (`BAMBOO,BAMBOO_SAPLING,JUNGLE_LOG,JUNGLE_SAPLING,JUNGLE_LEAVES,OAK_LOG,OAK_SAPLING,OAK_LEAVES,BIRCH_LOG,BIRCH_SAPLING,BIRCH_LEAVES,ACACIA_LOG,ACACIA_SAPLING,ACACIA_LEAVES,DARK_OAK_LOG,DARK_OAK_SAPLING,DARK_OAK_LEAVES,SPRUCE_LOG,SPRUCE_SAPLING,SPRUCE_LEAVES,BEETROOTS,COCOA,CHORUS_PLANT,CHORUS_FLOWER,SWEET_BERRY_BUSH,KELP,SEAGRASS,TALL_SEAGRASS,GRASS,TALL_GRASS,FERN,LARGE_FERN,CARROTS,WHEAT,POTATOES,PUMPKIN,PUMPKIN_STEM,ATTACHED_PUMPKIN_STEM,NETHER_WART,COCOA,VINE,MELON,MELON_STEM,ATTACHED_MELON_STEM,SUGAR_CANE,CACTUS,ALLIUM,AZURE_BLUET,BLUE_ORCHID,CORNFLOWER,DANDELION,LILAC,LILY_OF_THE_VALLEY,ORANGE_TULIP,OXEYE_DAISY,PEONY,PINK_TULIP,POPPY,RED_TULIP,ROSE_BUSH,SUNFLOWER,WHITE_TULIP,WITHER_ROSE`). Farm plots also allow player to kill animals in the plot.
 
 _Note: Permissions for farm plot breakage can be set with `/plot perm` for mayors and assistants._
 
