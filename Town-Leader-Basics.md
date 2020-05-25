@@ -8,11 +8,21 @@ To invite others to your town do `/t invite [name]`.
 
 To invite other towns to your nation, do `/n invite [town name]`.
 
+Residents cannot leave unless kicked. While this encourages growth of a town rather than leaving in a tough spot, it puts the mayor in a powerful position to do the citizens right. If you aren't careful, they might start a revolution and overthrow you!
+
 You might want to invest in stone bricks, as the cannot be broken with any tool, only with TNT. They make perfect walls.
+
+Don't forget, your nation and town has bills to pay! Town upkeep every day is $100, and nation upkeep is $200. To pay this, you might want to collect some taxes!
 
 # Tax Collection
 
-You can set daily tax collection on shops 
+You can set daily tax collection on [shops](https://github.com/cutething/nationsmc/wiki/Town-Leader-Basics#plot-types) or a daily tax on everyone in your town. 
+
+The command is `/town set taxes {$}`. This can be a flat number (amount) or a percentage using `/town toggle taxpercent`. If a resident can't pay his town tax when using flatrate taxation then he is kicked from the town, so don't make it insane. The perfect society would only need enough to pay for town/nation upkeep and expansion.
+
+You can also tax per-plot owned in the town using `/town set plottax {$}`. This charges each resident of a town for each plot they own. Setting it to 10 would charge Miner Steve 40 dollars if he owned 4 plots. If a resident can't pay his plot tax he loses his plot.
+
+Nations may also tax all towns in the nation. This is especially beneficial after taking over a town in a war, forcing them to pay your tax. The command is `/nation set taxes {$}`. Again, if a town can't pay it's tax then it is kicked from the nation.
 
 # Player Town Permissions
 
@@ -60,6 +70,8 @@ Land is sold by Mayors to Residents that are a part of their town, we do this wi
 To set the price for plots, be a mayor or assistant and do `/town set plotprice {$}`. If the {$} is not set, it will default to $0. 
 
 To sell a plot, be a mayor or assistant, stand in the plot you'd like to sell and do `/plot forsale {optional cost}`. The resident is now able to claim or buy the plot by using `/plot claim.`
+
+You can also tax per-plot owned in the town using `/town set plottax {$}`.
 
 ## Plot Types
 
