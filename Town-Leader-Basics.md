@@ -8,6 +8,8 @@ To invite others to your town do `/t invite [name]`.
 
 To invite other towns to your nation, do `/n invite [town name]`.
 
+You might want to invest in stone bricks, as the cannot be broken with any tool, only with TNT. They make perfect walls.
+
 # Player Town Permissions
 
 The defaults for citizens can be found by simply looking at `/t` in the `Perm:` section. To change these, you have a few commands to deviate from the defaults:
