@@ -5,6 +5,7 @@ I'd start on a small explanation of the gamemode **here (will be here shortly).*
 
 * [Misc Commands You Should Know](https://github.com/cutething/nationsmc/wiki/Commands-You-Should-Know)
 * [New Town Defaults](https://github.com/cutething/nationsmc/wiki/Defaults-for-New-Towns)
+* [Making Shops](https://github.com/cutething/nationsmc/wiki/Making-Shops)
 
 
 ***
@@ -12,4 +13,3 @@ I'd start on a small explanation of the gamemode **here (will be here shortly).*
 
 * [TownyAdvanced - How Towny Works](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works)
 * [TownyAdvanced - Commands List](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
-* [Making Shops](https://github.com/cutething/nationsmc/wiki/Making-Shops)
