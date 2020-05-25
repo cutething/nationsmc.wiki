@@ -12,3 +12,4 @@ I'd start on a small explanation of the gamemode **here (will be here shortly).*
 
 * [TownyAdvanced - How Towny Works](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works)
 * [TownyAdvanced - Commands List](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
+* [Making Shops](https://github.com/cutething/nationsmc/wiki/Making-Shops)
