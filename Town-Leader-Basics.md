@@ -8,6 +8,8 @@ To invite others to your town do `/t invite [name]`.
 
 To invite other towns to your nation, do `/n invite [town name]`.
 
+Claim land with `/t claim`. If you run out of townblocks to claim more land, you can do `/town buy bonus [number]` to buy more!
+
 Residents cannot leave unless kicked. While this encourages growth of a town rather than leaving in a tough spot, it puts the mayor in a powerful position to do the citizens right. If you aren't careful, they might start a revolution and overthrow you!
 
 You might want to invest in stone bricks, as the cannot be broken with any tool, only with TNT. They make perfect walls.
