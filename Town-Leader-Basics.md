@@ -14,7 +14,7 @@ Residents cannot leave unless kicked. While this encourages growth of a town rat
 
 You might want to invest in stone bricks, as the cannot be broken with any tool, only with TNT. They make perfect walls.
 
-Don't forget, your nation and town has bills to pay! Town upkeep every day is $100, and nation upkeep is $200. To pay this, you might want to collect some taxes!
+Don't forget, your nation and town has bills to pay! Town upkeep every day is $500, and nation upkeep is $1000. To pay this, you might want to collect some taxes!
 
 # Tax Collection
 
